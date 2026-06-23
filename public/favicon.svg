@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="单词拔河">
+  <rect width="64" height="64" rx="14" fill="#dff3ff"/>
+  <path d="M0 39h64v25H0z" fill="#2d9a4b"/>
+  <path d="M0 28h64v18H0z" fill="#cf4138"/>
+  <path d="M7 34h50" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M7 41h50" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M10 28h44" stroke="#8f5a2c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M26 19h12v24H26z" fill="#fff" stroke="#11345a" stroke-width="3" rx="5"/>
+  <circle cx="17" cy="24" r="7" fill="#d8f2ff" stroke="#11345a" stroke-width="3"/>
+  <path d="M13 31h9v13h-9z" fill="#2f80ed" stroke="#11345a" stroke-width="3" rx="3"/>
+  <circle cx="47" cy="24" r="7" fill="#ffe4dc" stroke="#11345a" stroke-width="3"/>
+  <path d="M42 31h9v13h-9z" fill="#e14d3f" stroke="#11345a" stroke-width="3" rx="3"/>
+</svg>
